@@ -1,0 +1,31 @@
+@YourProject_HostAddress = http://localhost:5021
+
+GET {{YourProject_HostAddress}}/api/students
+Accept: application/json
+
+###
+
+GET {{YourProject_HostAddress}}/api/students/1
+Accept: application/json
+
+###
+
+POST {{YourProject_HostAddress}}/api/students
+Content-Type: application/json
+
+{
+	"name": "Charlie"
+}
+
+###
+
+PUT {{YourProject_HostAddress}}/api/students/1
+Content-Type: application/json
+
+{
+	"name": "Charlie Updated"
+}
+
+###
+
+DELETE {{YourProject_HostAddress}}/api/students/1
